@@ -1,0 +1,91 @@
+<div class="flex min-h-screen flex-col bg-white">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-gray-200 bg-white/95 backdrop-blur-sm">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <!-- Logo -->
+        <a routerLink="/" class="flex items-center gap-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0a2463] text-sm font-bold text-white">E</span>
+          <span class="text-xl font-bold text-[#0a2463]">EventHub</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden items-center gap-8 md:flex">
+          <a routerLink="/" routerLinkActive="text-[#0a2463] font-semibold" [routerLinkActiveOptions]="{exact: true}" class="text-sm text-gray-600 hover:text-[#0a2463] transition-colors">Home</a>
+          <a routerLink="/events" routerLinkActive="text-[#0a2463] font-semibold" class="text-sm text-gray-600 hover:text-[#0a2463] transition-colors">Events</a>
+          <a routerLink="/about" routerLinkActive="text-[#0a2463] font-semibold" class="text-sm text-gray-600 hover:text-[#0a2463] transition-colors">About</a>
+        </nav>
+
+        <!-- CTA -->
+        <div class="hidden md:block">
+          <a routerLink="/events" class="inline-flex items-center justify-center rounded-lg bg-[#0a2463] px-4 py-2 text-sm font-medium text-white hover:bg-[#1e5aa8] transition-colors">
+            Find Events
+          </a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button type="button" class="md:hidden rounded-lg p-2 text-gray-600 hover:bg-gray-100" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+          <span class="sr-only">Open menu</span>
+          <span class="block h-5 w-5">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden border-t border-gray-200 md:hidden">
+      <div class="space-y-1 bg-white" style="padding: 12px 16px">
+        <a routerLink="/" class="block rounded-lg px-3 py-2 text-base font-medium text-gray-600 hover:bg-gray-50 hover:text-[#0a2463]">Home</a>
+        <a routerLink="/events" class="block rounded-lg px-3 py-2 text-base font-medium text-gray-600 hover:bg-gray-50 hover:text-[#0a2463]">Events</a>
+        <a routerLink="/about" class="block rounded-lg px-3 py-2 text-base font-medium text-gray-600 hover:bg-gray-50 hover:text-[#0a2463]">About</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1">
+    <router-outlet />
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 bg-gray-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" style="padding-top: 48px; padding-bottom: 48px">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <div class="flex items-center gap-2" style="margin-bottom: 16px">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0a2463] text-sm font-bold text-white">E</span>
+            <span class="text-lg font-bold text-[#0a2463]">EventHub</span>
+          </div>
+          <p class="text-sm text-gray-500">Creating exceptional experiences that inspire, educate, and connect since 2018.</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-gray-900" style="margin-bottom: 12px">Explore</h3>
+          <ul class="space-y-2">
+            <li><a routerLink="/" class="text-sm text-gray-500 hover:text-[#0a2463]">Home</a></li>
+            <li><a routerLink="/events" class="text-sm text-gray-500 hover:text-[#0a2463]">All Events</a></li>
+            <li><a routerLink="/about" class="text-sm text-gray-500 hover:text-[#0a2463]">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-gray-900" style="margin-bottom: 12px">Categories</h3>
+          <ul class="space-y-2">
+            <li><a routerLink="/events" class="text-sm text-gray-500 hover:text-[#0a2463]">Conferences</a></li>
+            <li><a routerLink="/events" class="text-sm text-gray-500 hover:text-[#0a2463]">Workshops</a></li>
+            <li><a routerLink="/events" class="text-sm text-gray-500 hover:text-[#0a2463]">Networking</a></li>
+            <li><a routerLink="/events" class="text-sm text-gray-500 hover:text-[#0a2463]">Social Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-gray-900" style="margin-bottom: 12px">Contact</h3>
+          <ul class="space-y-2">
+            <li class="text-sm text-gray-500">hello&#64;eventhub.com</li>
+            <li class="text-sm text-gray-500">+1 (555) 123-4567</li>
+            <li class="text-sm text-gray-500">San Francisco, CA</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-200" style="margin-top: 32px; padding-top: 24px">
+        <p class="text-sm text-gray-400">© 2024 EventHub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</div>

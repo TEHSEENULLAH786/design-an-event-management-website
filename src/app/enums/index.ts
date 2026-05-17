@@ -1,0 +1,1 @@
+export { EventCategory, PriceRange } from './event.enum';

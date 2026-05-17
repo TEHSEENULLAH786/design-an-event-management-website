@@ -1,0 +1,1 @@
+export type { Event, Speaker, AgendaItem, EventFilter } from './event.model';

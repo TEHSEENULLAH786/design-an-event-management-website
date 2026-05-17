@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+html, body { height: 100%; font-family: 'Inter', sans-serif; color: #1a1a2e; color-scheme: light only; }
+app-root { display: block; min-height: 100vh; }
+
+/*
+ * Default body background. Wrapped in @layer base so any bg-* utility the
+ * AI adds to <body> (or html) still wins — un-layered rules ALWAYS beat
+ * @layer utilities per the CSS cascade-layers spec, which is why we can't
+ * just write `body { background: white }` at the top level.
+ *
+ * The AI may explicitly set a different background (dark theme, brand
+ * color, etc.) and that override will work normally. This default only
+ * fires when the AI leaves body unstyled, preventing the parent iframe's
+ * dark background from bleeding through.
+ */
+@layer base {
+  body { background-color: #ffffff; }
+}

@@ -1,0 +1,1 @@
+export { EVENTS, CATEGORIES } from './events.constants';
